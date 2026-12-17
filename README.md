@@ -47,6 +47,15 @@
 ![Git](https://img.shields.io/badge/Git-241b2b?style=for-the-badge&logo=git&logoColor=f4a7c7)
 ![VS Code](https://img.shields.io/badge/VS%20Code-241b2b?style=for-the-badge&logo=visualstudiocode&logoColor=9bcaff)
 
+## 🧩 Competitive Programming
+
+<div align="center">
+
+[![LeetCode stats](https://leetcard.jacoblin.cool/awakenutt?ext=heatmap&colors=15121b,211b29,f8edf4,e8bed2,ff9ecb,ffb6d5,ffd166,8bd49b&radius=12&font=Baloo_2)](https://leetcode.com/u/awakenutt/)
+
+<a href="https://leetcode.com/u/awakenutt/"><img src="https://img.shields.io/badge/LeetCode-awakenutt-f5a1ca?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode profile: awakenutt" /></a>
+
+</div>
 ## 📊 GitHub garden
 
 <div align="center">
@@ -67,6 +76,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:d978a8,100:120e18&section=footer" alt="Sakura wave footer" />
 
 </div>
+
 
 
 
