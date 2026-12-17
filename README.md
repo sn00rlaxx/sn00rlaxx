@@ -17,14 +17,16 @@
 ## 🌷 About me
 
 ```bash
-minh@ sakura-garden MINGW64 ~
-$ whoami
-Nguyen Xuan Duy Minh
+minhng9907@ sakura-garden MINGW64 ~
+Information
+Nguyen Xuan Duy Minh - sn00rlax - Awaken
+18+
+University of Transport Technology
 
-$ cat role.txt
+Role
 Full Stack Developer
 
-$ ls toolkit/
+Toolkit
 python/  javascript/  flutter/  cpp/
 
 $ echo "Thanks for visiting 🌸"
