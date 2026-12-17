@@ -1,0 +1,664 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720" role="img" aria-labelledby="title desc">
+  <title id="title">Nguyen Duy Minh — Git Bash Terminal Profile</title>
+  <desc id="desc">Authentic Git Bash (MINGW64) terminal profile for Nguyen Duy Minh (sn00rlaxx) with sakura theme.</desc>
+  <defs>
+    <style>
+      .term {
+        font-family: "Cascadia Mono", "Consolas", "Courier New", monospace;
+        font-size: 14.5px;
+        white-space: pre;
+      }
+      .title-text {
+        font-family: "Segoe UI", "Cascadia Mono", Consolas, sans-serif;
+        font-size: 12.5px;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor {
+        animation: blink 1.05s steps(1, end) infinite;
+      }
+    </style>
+    <clipPath id="win-clip">
+      <rect x="0" y="0" width="1080" height="720" rx="10"/>
+    </clipPath>
+    <radialGradient id="treeGlow" cx="78%" cy="32%" r="54%">
+      <stop offset="0%" stop-color="#f4a0ca" stop-opacity="0.18"/>
+      <stop offset="45%" stop-color="#9d4e78" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="petalLight" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#fff7fb"/>
+      <stop offset="55%" stop-color="#fbc7e0"/>
+      <stop offset="100%" stop-color="#e37aad"/>
+    </radialGradient>
+    <radialGradient id="petalMid" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#ffe6f2"/>
+      <stop offset="60%" stop-color="#ef92bf"/>
+      <stop offset="100%" stop-color="#c4568c"/>
+    </radialGradient>
+    <radialGradient id="petalDeep" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#f3b6d4"/>
+      <stop offset="65%" stop-color="#c96597"/>
+      <stop offset="100%" stop-color="#8c3b65"/>
+    </radialGradient>
+    <linearGradient id="barkMain" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#24151e"/>
+      <stop offset="50%" stop-color="#3d2634"/>
+      <stop offset="100%" stop-color="#57374a"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9de0ad"/>
+      <stop offset="100%" stop-color="#4e8a62"/>
+    </linearGradient>
+    <filter id="moonGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="canopyBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <g id="fl-light">
+      <g fill="url(#petalLight)">
+        <path d="M0,-1 C-4.2,-3.8 -4.8,-10.5 -1.4,-12.5 L0,-10 L1.4,-12.5 C4.8,-10.5 4.2,-3.8 0,-1 Z" transform="rotate(0)"/>
+        <path d="M0,-1 C-4.2,-3.8 -4.8,-10.5 -1.4,-12.5 L0,-10 L1.4,-12.5 C4.8,-10.5 4.2,-3.8 0,-1 Z" transform="rotate(72)"/>
+        <path d="M0,-1 C-4.2,-3.8 -4.8,-10.5 -1.4,-12.5 L0,-10 L1.4,-12.5 C4.8,-10.5 4.2,-3.8 0,-1 Z" transform="rotate(144)"/>
+        <path d="M0,-1 C-4.2,-3.8 -4.8,-10.5 -1.4,-12.5 L0,-10 L1.4,-12.5 C4.8,-10.5 4.2,-3.8 0,-1 Z" transform="rotate(216)"/>
+        <path d="M0,-1 C-4.2,-3.8 -4.8,-10.5 -1.4,-12.5 L0,-10 L1.4,-12.5 C4.8,-10.5 4.2,-3.8 0,-1 Z" transform="rotate(288)"/>
+      </g>
+      <g stroke="#ffe194" stroke-width="0.6" opacity="0.9">
+        <line x1="0" y1="0" x2="0" y2="-4.2" transform="rotate(18)"/>
+        <line x1="0" y1="0" x2="0" y2="-4.2" transform="rotate(90)"/>
+        <line x1="0" y1="0" x2="0" y2="-4.2" transform="rotate(162)"/>
+        <line x1="0" y1="0" x2="0" y2="-4.2" transform="rotate(234)"/>
+        <line x1="0" y1="0" x2="0" y2="-4.2" transform="rotate(306)"/>
+      </g>
+      <circle cx="0" cy="0" r="2.1" fill="#d94f8d"/>
+      <circle cx="0" cy="0" r="1.0" fill="#ffe699"/>
+    </g>
+
+    <g id="fl-mid">
+      <g fill="url(#petalMid)">
+        <path d="M0,-1 C-4,-3.5 -4.4,-9.8 -1.2,-11.5 L0,-9.2 L1.2,-11.5 C4.4,-9.8 4,-3.5 0,-1 Z" transform="rotate(0)"/>
+        <path d="M0,-1 C-4,-3.5 -4.4,-9.8 -1.2,-11.5 L0,-9.2 L1.2,-11.5 C4.4,-9.8 4,-3.5 0,-1 Z" transform="rotate(72)"/>
+        <path d="M0,-1 C-4,-3.5 -4.4,-9.8 -1.2,-11.5 L0,-9.2 L1.2,-11.5 C4.4,-9.8 4,-3.5 0,-1 Z" transform="rotate(144)"/>
+        <path d="M0,-1 C-4,-3.5 -4.4,-9.8 -1.2,-11.5 L0,-9.2 L1.2,-11.5 C4.4,-9.8 4,-3.5 0,-1 Z" transform="rotate(216)"/>
+        <path d="M0,-1 C-4,-3.5 -4.4,-9.8 -1.2,-11.5 L0,-9.2 L1.2,-11.5 C4.4,-9.8 4,-3.5 0,-1 Z" transform="rotate(288)"/>
+      </g>
+      <circle cx="0" cy="0" r="1.8" fill="#c7437f"/>
+      <circle cx="0" cy="0" r="0.8" fill="#ffd27d"/>
+    </g>
+
+    <g id="fl-deep">
+      <g fill="url(#petalDeep)">
+        <path d="M0,-1 C-3.8,-3.2 -4,-9 -1.1,-10.5 L0,-8.5 L1.1,-10.5 C4,-9 3.8,-3.2 0,-1 Z" transform="rotate(0)"/>
+        <path d="M0,-1 C-3.8,-3.2 -4,-9 -1.1,-10.5 L0,-8.5 L1.1,-10.5 C4,-9 3.8,-3.2 0,-1 Z" transform="rotate(72)"/>
+        <path d="M0,-1 C-3.8,-3.2 -4,-9 -1.1,-10.5 L0,-8.5 L1.1,-10.5 C4,-9 3.8,-3.2 0,-1 Z" transform="rotate(144)"/>
+        <path d="M0,-1 C-3.8,-3.2 -4,-9 -1.1,-10.5 L0,-8.5 L1.1,-10.5 C4,-9 3.8,-3.2 0,-1 Z" transform="rotate(216)"/>
+        <path d="M0,-1 C-3.8,-3.2 -4,-9 -1.1,-10.5 L0,-8.5 L1.1,-10.5 C4,-9 3.8,-3.2 0,-1 Z" transform="rotate(288)"/>
+      </g>
+      <circle cx="0" cy="0" r="1.5" fill="#9e3164"/>
+    </g>
+
+    <g id="young-leaf">
+      <path d="M0,0 C3,-5 8,-9 14,-8 C11,-2 6,2 0,0 Z" fill="url(#leafGrad)"/>
+      <path d="M1,-0.5 L11,-6.5" stroke="#bfeec9" stroke-width="0.6" opacity="0.7"/>
+    </g>
+    <g id="bud">
+      <path d="M0,0 C-2.5,-2 -2.8,-6.5 0,-8.5 C2.8,-6.5 2.5,-2 0,0 Z" fill="#e87bb0"/>
+      <path d="M-1.5,0 Q0,1.5 1.5,0" fill="none" stroke="#634254" stroke-width="0.9"/>
+    </g>
+
+    <path id="petal-1" d="M0,-6.5 C3.8,-4 4.2,2.5 0,6.5 C-4.2,2.5 -3.8,-4 0,-6.5 Z" fill="url(#petalLight)"/>
+    <path id="petal-2" d="M0,-5.5 C3.2,-3.2 3.5,2 0,5.5 C-3.5,2 -3.2,-3.2 0,-5.5 Z" fill="url(#petalMid)"/>
+
+    <!-- Anime Cel-Shaded Blossom Cloud Puff -->
+    <g id="anime-puff">
+      <circle cx="0" cy="0" r="24"/>
+      <circle cx="-18" cy="7" r="19"/>
+      <circle cx="19" cy="6" r="19"/>
+      <circle cx="-10" cy="-14" r="18"/>
+      <circle cx="12" cy="-13" r="18"/>
+      <circle cx="0" cy="14" r="17"/>
+    </g>
+    <!-- Hanging Blossom Cluster -->
+    <g id="hang-cluster">
+      <path d="M0,0 Q2,18 -2,36" fill="none" stroke="#3d2634" stroke-width="1.2"/>
+      <use href="#fl-mid" transform="translate(-1,12) scale(0.75)"/>
+      <use href="#fl-light" transform="translate(2,22) scale(0.8)"/>
+      <use href="#fl-mid" transform="translate(-2,32) scale(0.7)"/>
+      <use href="#bud" transform="translate(-2,39) rotate(175)"/>
+    </g>
+    <!-- 4-Point Anime Sparkle Star -->
+    <path id="star-4pt" d="M0,-6 Q0.8,-0.8 6,0 Q0.8,0.8 0,6 Q-0.8,0.8 -6,0 Q-0.8,-0.8 0,-6 Z"/>
+  </defs>
+
+  <g clip-path="url(#win-clip)">
+    <!-- Terminal Background -->
+    <rect width="1080" height="720" fill="#0d1117"/>
+    <rect width="1080" height="720" fill="url(#treeGlow)"/>
+
+    <!-- Crescent Moon & Starry Night Sky -->
+    <g>
+      <path d="M982,82 A26,26 0 1,0 1013,117 A20,20 0 1,1 982,82 Z" fill="#ffebc9" opacity="0.38" filter="url(#moonGlow)"/>
+
+      <!-- Distant Pinpoint Stars -->
+      <g opacity="0.45">
+        <circle cx="72" cy="58" r="1.0" fill="#cbe4ff"/><circle cx="145" cy="92" r="0.9" fill="#ffe9c7"/>
+        <circle cx="218" cy="52" r="1.1" fill="#ffd9eb"/><circle cx="295" cy="112" r="0.8" fill="#ffffff"/>
+        <circle cx="368" cy="64" r="1.2" fill="#cbe4ff"/><circle cx="445" cy="88" r="0.9" fill="#ffd9eb"/>
+        <circle cx="512" cy="54" r="1.1" fill="#ffe9c7"/><circle cx="568" cy="118" r="1.0" fill="#ffffff"/>
+        <circle cx="635" cy="88" r="1.2" fill="#ffd9eb"/><circle cx="710" cy="64" r="1.0" fill="#e6edf3"/>
+        <circle cx="792" cy="76" r="1.4" fill="#ffe9c7"/><circle cx="888" cy="58" r="1.1" fill="#ffd9eb"/>
+        <circle cx="945" cy="68" r="0.9" fill="#cbe4ff"/><circle cx="1042" cy="142" r="1.3" fill="#e6edf3"/>
+        <circle cx="605" cy="142" r="1.0" fill="#ffe9c7"/><circle cx="668" cy="196" r="1.1" fill="#ffd9eb"/>
+        <circle cx="1055" cy="74" r="0.9" fill="#ffe9c7"/><circle cx="540" cy="195" r="0.9" fill="#cbe4ff"/>
+        <circle cx="485" cy="275" r="1.0" fill="#ffd9eb"/><circle cx="562" cy="310" r="1.1" fill="#ffe9c7"/>
+        <circle cx="420" cy="365" r="0.8" fill="#ffffff"/><circle cx="535" cy="435" r="1.0" fill="#cbe4ff"/>
+        <circle cx="590" cy="510" r="0.9" fill="#ffd9eb"/><circle cx="495" cy="585" r="1.0" fill="#ffe9c7"/>
+        <circle cx="1048" cy="485" r="1.1" fill="#cbe4ff"/><circle cx="1028" cy="560" r="0.9" fill="#ffd9eb"/>
+        <circle cx="645" cy="605" r="1.0" fill="#ffffff"/><circle cx="725" cy="565" r="0.8" fill="#ffe9c7"/>
+      </g>
+
+      <!-- Twinkling 4-Point Anime Sparkle Stars -->
+      <g transform="translate(625,65) scale(0.85)"><use href="#star-4pt" fill="#ffd9eb"><animate attributeName="opacity" values="0.2;0.75;0.2" dur="3.4s" repeatCount="indefinite"/></use></g>
+      <g transform="translate(752,92) scale(0.75)"><use href="#star-4pt" fill="#ffe9c7"><animate attributeName="opacity" values="0.65;0.15;0.65" dur="4.1s" repeatCount="indefinite"/></use></g>
+      <g transform="translate(928,62) scale(0.95)"><use href="#star-4pt" fill="#cbe4ff"><animate attributeName="opacity" values="0.25;0.8;0.25" dur="3.8s" repeatCount="indefinite"/></use></g>
+      <g transform="translate(555,152) scale(0.7)"><use href="#star-4pt" fill="#ffd9eb"><animate attributeName="opacity" values="0.5;0.15;0.5" dur="4.6s" repeatCount="indefinite"/></use></g>
+      <g transform="translate(1045,102) scale(0.8)"><use href="#star-4pt" fill="#ffe9c7"><animate attributeName="opacity" values="0.2;0.7;0.2" dur="3.2s" repeatCount="indefinite"/></use></g>
+      <g transform="translate(578,388) scale(0.65)"><use href="#star-4pt" fill="#cbe4ff"><animate attributeName="opacity" values="0.55;0.15;0.55" dur="5.0s" repeatCount="indefinite"/></use></g>
+      <g transform="translate(1052,520) scale(0.75)"><use href="#star-4pt" fill="#ffd9eb"><animate attributeName="opacity" values="0.2;0.65;0.2" dur="4.4s" repeatCount="indefinite"/></use></g>
+    </g>
+
+    <!-- ==================== ANIME SAKURA LANDSCAPE ==================== -->
+    <g opacity="0.45">
+      <!-- Distant Layered Mountain Silhouettes -->
+      <path d="M520,720 L520,685 Q640,655 750,670 Q860,680 960,645 Q1025,622 1080,615 L1080,720 Z" fill="#172033" opacity="0.85"/>
+      <path d="M460,720 L460,695 Q610,675 770,692 Q920,675 1080,648 L1080,720 Z" fill="#1d283d" opacity="0.75"/>
+
+      <!-- Grassy Meadow & Fallen Pink Petal Carpet -->
+      <path d="M480,720 Q680,702 820,706 Q960,704 1080,710 L1080,720 Z" fill="#3b5e3c" opacity="0.75"/>
+      <ellipse cx="835" cy="713" rx="165" ry="7" fill="#f2a2ca" opacity="0.38"/>
+      <ellipse cx="795" cy="716" rx="125" ry="5" fill="#ffd6e8" opacity="0.32"/>
+
+      <!-- Wide Umbrella Anime Canopy Cloud Base (3 Tonal Layers: Shadow -> Mid -> Sunlit Crown) -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-0.25 815 540; 0.4 815 540; -0.25 815 540" dur="10s" repeatCount="indefinite"/>
+
+        <!-- 1. Deep Shadow Canopy Under-clouds -->
+        <g fill="#7d3158" opacity="0.45">
+          <use href="#anime-puff" transform="translate(615,285) scale(1.75)"/>
+          <use href="#anime-puff" transform="translate(680,220) scale(1.9)"/>
+          <use href="#anime-puff" transform="translate(765,175) scale(2.15)"/>
+          <use href="#anime-puff" transform="translate(865,190) scale(2.2)"/>
+          <use href="#anime-puff" transform="translate(955,245) scale(1.95)"/>
+          <use href="#anime-puff" transform="translate(1015,320) scale(1.6)"/>
+          <use href="#anime-puff" transform="translate(650,355) scale(1.5)"/>
+          <use href="#anime-puff" transform="translate(730,335) scale(1.65)"/>
+          <use href="#anime-puff" transform="translate(915,345) scale(1.65)"/>
+          <use href="#anime-puff" transform="translate(985,395) scale(1.35)"/>
+        </g>
+
+        <!-- 2. Vibrant Anime Sakura Mid Clouds -->
+        <g fill="#d96ba0" opacity="0.40">
+          <use href="#anime-puff" transform="translate(625,265) scale(1.55)"/>
+          <use href="#anime-puff" transform="translate(690,200) scale(1.7)"/>
+          <use href="#anime-puff" transform="translate(775,155) scale(1.95)"/>
+          <use href="#anime-puff" transform="translate(875,170) scale(1.95)"/>
+          <use href="#anime-puff" transform="translate(960,225) scale(1.75)"/>
+          <use href="#anime-puff" transform="translate(1018,302) scale(1.4)"/>
+          <use href="#anime-puff" transform="translate(660,335) scale(1.3)"/>
+          <use href="#anime-puff" transform="translate(740,310) scale(1.45)"/>
+          <use href="#anime-puff" transform="translate(925,320) scale(1.45)"/>
+          <use href="#anime-puff" transform="translate(992,375) scale(1.2)"/>
+        </g>
+
+        <!-- 3. Sunlit Creamy-Pink Crown Highlights -->
+        <g fill="#ffd4e8" opacity="0.36">
+          <use href="#anime-puff" transform="translate(785,135) scale(1.55)"/>
+          <use href="#anime-puff" transform="translate(882,148) scale(1.55)"/>
+          <use href="#anime-puff" transform="translate(702,178) scale(1.35)"/>
+          <use href="#anime-puff" transform="translate(962,202) scale(1.35)"/>
+          <use href="#anime-puff" transform="translate(1022,282) scale(1.1)"/>
+          <use href="#anime-puff" transform="translate(835,195) scale(1.4)"/>
+          <use href="#anime-puff" transform="translate(638,242) scale(1.15)"/>
+        </g>
+
+        <!-- Cascading Weeping Blossom Tendrils (Right & Lower Canopy) -->
+        <use href="#hang-cluster" transform="translate(625,365)"/>
+        <use href="#hang-cluster" transform="translate(675,382)"/>
+        <use href="#hang-cluster" transform="translate(895,385) scale(1.15)"/>
+        <use href="#hang-cluster" transform="translate(935,412) scale(1.2)"/>
+        <use href="#hang-cluster" transform="translate(978,432) scale(1.25)"/>
+        <use href="#hang-cluster" transform="translate(1018,415) scale(1.15)"/>
+        <use href="#hang-cluster" transform="translate(1045,385)"/>
+      </g>
+
+      <!-- Layer 1: Deep Shadow Blossoms -->
+      <g opacity="0.72">
+        <animateTransform attributeName="transform" type="rotate" values="-0.35 960 480; 0.55 960 480; -0.35 960 480" dur="10s" repeatCount="indefinite"/>
+        <use href="#fl-deep" transform="translate(868.2,108.6) rotate(10) scale(1.07)"/>
+        <use href="#fl-deep" transform="translate(885.2,116.3) rotate(51) scale(1.16)"/>
+        <use href="#fl-deep" transform="translate(874.4,116.6) rotate(2) scale(1.01)"/>
+        <use href="#fl-deep" transform="translate(859.6,130.9) rotate(45) scale(0.76)"/>
+        <use href="#fl-deep" transform="translate(893.6,126.3) rotate(51) scale(0.96)"/>
+        <use href="#fl-deep" transform="translate(890.5,118) rotate(59) scale(0.75)"/>
+        <use href="#fl-deep" transform="translate(925.7,104.5) rotate(52) scale(1.15)"/>
+        <use href="#fl-deep" transform="translate(874.9,141.4) rotate(11) scale(0.95)"/>
+        <use href="#fl-deep" transform="translate(898,105.8) rotate(9) scale(1.02)"/>
+        <use href="#fl-deep" transform="translate(965.3,130.6) rotate(30) scale(1.2)"/>
+        <use href="#fl-deep" transform="translate(958.3,80.7) rotate(0) scale(1.13)"/>
+        <use href="#fl-deep" transform="translate(961.2,136.8) rotate(60) scale(1)"/>
+        <use href="#fl-deep" transform="translate(944.1,98.7) rotate(21) scale(0.76)"/>
+        <use href="#fl-deep" transform="translate(998.9,95.9) rotate(56) scale(1.15)"/>
+        <use href="#fl-deep" transform="translate(915.8,100.2) rotate(58) scale(0.8)"/>
+        <use href="#fl-deep" transform="translate(929.5,121.1) rotate(28) scale(1.16)"/>
+        <use href="#fl-deep" transform="translate(975.1,84.7) rotate(20) scale(0.99)"/>
+        <use href="#fl-deep" transform="translate(958.8,136.3) rotate(47) scale(0.87)"/>
+        <use href="#fl-deep" transform="translate(952.6,189) rotate(41) scale(1.17)"/>
+        <use href="#fl-deep" transform="translate(1029.4,206.7) rotate(63) scale(1.16)"/>
+        <use href="#fl-deep" transform="translate(1027.8,199.1) rotate(47) scale(1.06)"/>
+        <use href="#fl-deep" transform="translate(979.5,221.4) rotate(7) scale(1.13)"/>
+        <use href="#fl-deep" transform="translate(1006.6,248.7) rotate(49) scale(1.02)"/>
+        <use href="#fl-deep" transform="translate(1051.9,273) rotate(29) scale(1.18)"/>
+        <use href="#fl-deep" transform="translate(1040,256.3) rotate(47) scale(0.86)"/>
+        <use href="#fl-deep" transform="translate(831.1,235.1) rotate(3) scale(1.04)"/>
+        <use href="#fl-deep" transform="translate(861,218.6) rotate(53) scale(0.82)"/>
+        <use href="#fl-deep" transform="translate(793.6,208.8) rotate(38) scale(0.88)"/>
+        <use href="#fl-deep" transform="translate(894.2,187.5) rotate(69) scale(0.86)"/>
+        <use href="#fl-deep" transform="translate(865.9,191.6) rotate(63) scale(1.03)"/>
+        <use href="#fl-deep" transform="translate(865.9,167.2) rotate(24) scale(0.88)"/>
+        <use href="#fl-deep" transform="translate(816.9,167.8) rotate(7) scale(1.07)"/>
+        <use href="#fl-deep" transform="translate(800.6,197.5) rotate(70) scale(1.03)"/>
+        <use href="#fl-deep" transform="translate(901.9,232.7) rotate(8) scale(0.85)"/>
+        <use href="#fl-deep" transform="translate(907.9,211.7) rotate(64) scale(0.95)"/>
+        <use href="#fl-deep" transform="translate(889.4,210.3) rotate(30) scale(0.98)"/>
+        <use href="#fl-deep" transform="translate(884,215.3) rotate(12) scale(0.77)"/>
+        <use href="#fl-deep" transform="translate(876.8,246.7) rotate(35) scale(0.81)"/>
+        <use href="#fl-deep" transform="translate(868.3,242.3) rotate(2) scale(0.86)"/>
+        <use href="#fl-deep" transform="translate(714,165.5) rotate(47) scale(0.98)"/>
+        <use href="#fl-deep" transform="translate(753.4,128.8) rotate(14) scale(1.03)"/>
+        <use href="#fl-deep" transform="translate(723.4,134.3) rotate(31) scale(1.02)"/>
+        <use href="#fl-deep" transform="translate(758.2,137.2) rotate(38) scale(0.94)"/>
+        <use href="#fl-deep" transform="translate(746,158.4) rotate(31) scale(1.07)"/>
+        <use href="#fl-deep" transform="translate(777.8,174.7) rotate(47) scale(0.79)"/>
+        <use href="#fl-deep" transform="translate(765.6,188.4) rotate(2) scale(0.94)"/>
+        <use href="#fl-deep" transform="translate(795.6,163.8) rotate(70) scale(0.91)"/>
+        <use href="#fl-deep" transform="translate(691.7,110.2) rotate(53) scale(1.17)"/>
+        <use href="#fl-deep" transform="translate(694,113.8) rotate(7) scale(1.14)"/>
+        <use href="#fl-deep" transform="translate(721.7,136.7) rotate(15) scale(1.05)"/>
+        <use href="#fl-deep" transform="translate(720.4,144.6) rotate(11) scale(1.19)"/>
+        <use href="#fl-deep" transform="translate(680.7,138) rotate(50) scale(1.13)"/>
+        <use href="#fl-deep" transform="translate(653.8,127.4) rotate(6) scale(0.95)"/>
+        <use href="#fl-deep" transform="translate(678.2,139.9) rotate(47) scale(0.78)"/>
+        <use href="#fl-deep" transform="translate(733.9,258.2) rotate(29) scale(1.13)"/>
+        <use href="#fl-deep" transform="translate(688.7,271.7) rotate(55) scale(0.97)"/>
+        <use href="#fl-deep" transform="translate(772.5,276) rotate(65) scale(0.91)"/>
+        <use href="#fl-deep" transform="translate(707.3,278.1) rotate(63) scale(1.15)"/>
+        <use href="#fl-deep" transform="translate(737.3,269.8) rotate(32) scale(0.82)"/>
+        <use href="#fl-deep" transform="translate(667.2,239.5) rotate(44) scale(0.84)"/>
+        <use href="#fl-deep" transform="translate(649.6,243.8) rotate(69) scale(0.93)"/>
+        <use href="#fl-deep" transform="translate(635.7,285.5) rotate(71) scale(0.89)"/>
+        <use href="#fl-deep" transform="translate(636.2,248) rotate(68) scale(1.06)"/>
+        <use href="#fl-deep" transform="translate(651.5,250.6) rotate(59) scale(0.9)"/>
+        <use href="#fl-deep" transform="translate(715.2,329.4) rotate(43) scale(0.89)"/>
+        <use href="#fl-deep" transform="translate(718.8,350.1) rotate(39) scale(1.13)"/>
+        <use href="#fl-deep" transform="translate(701.1,359) rotate(26) scale(0.87)"/>
+        <use href="#fl-deep" transform="translate(838.8,417.6) rotate(62) scale(1.01)"/>
+        <use href="#fl-deep" transform="translate(830.6,416.9) rotate(3) scale(0.81)"/>
+        <use href="#fl-deep" transform="translate(831.5,396) rotate(70) scale(1.19)"/>
+        <use href="#fl-deep" transform="translate(809.7,399.1) rotate(16) scale(1.18)"/>
+        <use href="#fl-deep" transform="translate(846,392) rotate(35) scale(1.19)"/>
+        <use href="#fl-deep" transform="translate(854.8,379.8) rotate(14) scale(1.07)"/>
+        <use href="#fl-deep" transform="translate(783.2,388.1) rotate(62) scale(1.06)"/>
+        <use href="#fl-deep" transform="translate(848,388.2) rotate(59) scale(0.87)"/>
+        <use href="#fl-deep" transform="translate(817.5,360.8) rotate(21) scale(0.94)"/>
+        <use href="#fl-deep" transform="translate(769.6,393.3) rotate(16) scale(0.82)"/>
+        <use href="#fl-deep" transform="translate(712.8,406.6) rotate(6) scale(0.93)"/>
+        <use href="#fl-deep" transform="translate(765.2,424.2) rotate(42) scale(0.75)"/>
+        <use href="#fl-deep" transform="translate(745.7,450.8) rotate(49) scale(1.1)"/>
+        <use href="#fl-deep" transform="translate(768.3,464) rotate(48) scale(1.12)"/>
+      </g>
+
+      <!-- Layer 2: Ancient Leaning Trunk, Buttress Roots & Wide Arching Boughs -->
+      <g fill="url(#barkMain)">
+        <!-- Broad leaning trunk with wide spreading buttress roots -->
+        <path d="M715,716 C755,705 780,680 792,642 C804,602 802,555 788,505 C780,475 772,448 765,422 L795,416 C806,445 820,475 832,510 C848,560 852,610 866,652 C880,692 908,708 945,716 L885,718 C865,706 850,696 832,692 C812,696 792,708 770,718 Z"/>
+        <!-- Extra gnarled root flares -->
+        <path d="M750,716 C768,696 785,682 802,672 C795,688 788,704 780,716 Z" opacity="0.85"/>
+        <path d="M895,716 C878,694 862,678 844,668 C852,684 860,702 868,716 Z" opacity="0.85"/>
+
+        <!-- Wide Horizontal Left Arching Bough -->
+        <path d="M778,485 C740,455 695,425 645,402 C618,390 595,385 575,384 C598,376 625,380 656,392 C712,412 758,442 794,472 Z"/>
+        <!-- Upper-Left Crown Bough -->
+        <path d="M782,450 C760,398 730,348 690,302 C670,278 652,260 634,248 C658,256 682,276 706,304 C746,348 778,396 800,444 Z"/>
+        <!-- Central Main Crown Limb -->
+        <path d="M792,435 C805,378 815,318 812,255 C810,222 804,195 796,172 C812,192 824,220 828,255 C834,318 826,378 812,435 Z"/>
+        <!-- Sweeping Long Right Horizontal Bough (iconic anime silhouette) -->
+        <path d="M808,478 C852,448 905,426 965,412 C995,405 1020,404 1042,406 C1018,396 988,395 955,402 C894,415 840,438 798,466 Z"/>
+        <!-- Secondary Upper-Right Bough -->
+        <path d="M804,448 C842,402 888,362 945,332 C972,318 996,310 1018,308 C992,302 964,308 934,322 C878,350 832,390 794,436 Z"/>
+      </g>
+
+      <!-- Fine Twigs & Gnarled Bark Texture -->
+      <g fill="none" stroke-linecap="round">
+        <path d="M685,418 C662,436 642,456 626,478" stroke="#3d2634" stroke-width="2.6"/>
+        <path d="M720,338 C694,348 670,362 650,380" stroke="#3d2634" stroke-width="2.4"/>
+        <path d="M895,428 C918,450 936,476 950,505" stroke="#3d2634" stroke-width="2.6"/>
+        <path d="M965,412 C988,434 1008,460 1022,490" stroke="#3d2634" stroke-width="2.2"/>
+        <path d="M892,360 C914,330 932,298 944,265" stroke="#3d2634" stroke-width="2.4"/>
+        <path d="M752,368 C735,335 720,300 712,265" stroke="#3d2634" stroke-width="2.4"/>
+        <!-- Bark ridges & highlights -->
+        <path d="M778,705 C798,655 814,595 802,515 C796,475 788,448 782,425" stroke="#6e485d" stroke-width="1.6" opacity="0.55"/>
+        <path d="M812,695 C824,642 828,582 818,512" stroke="#180d14" stroke-width="1.8" opacity="0.65"/>
+        <path d="M845,698 C836,645 832,592 824,538" stroke="#180d14" stroke-width="1.5" opacity="0.55"/>
+        <path d="M814,462 C858,436 908,416 968,404" stroke="#6e485d" stroke-width="1.2" opacity="0.45"/>
+      </g>
+
+      <!-- Layer 3: Mid-tone Blossoms -->
+      <g opacity="0.86">
+        <animateTransform attributeName="transform" type="rotate" values="-0.45 960 480; 0.65 960 480; -0.45 960 480" dur="9s" repeatCount="indefinite"/>
+        <use href="#fl-mid" transform="translate(886.1,107.5) rotate(9) scale(0.78)"/>
+        <use href="#fl-mid" transform="translate(882.3,135.9) rotate(18) scale(0.72)"/>
+        <use href="#fl-mid" transform="translate(895,146.1) rotate(20) scale(0.76)"/>
+        <use href="#fl-mid" transform="translate(924.4,108.6) rotate(27) scale(0.72)"/>
+        <use href="#fl-mid" transform="translate(914.9,134.5) rotate(57) scale(0.88)"/>
+        <use href="#fl-mid" transform="translate(997.3,105.9) rotate(48) scale(0.83)"/>
+        <use href="#fl-mid" transform="translate(994.2,106.5) rotate(1) scale(1.12)"/>
+        <use href="#fl-mid" transform="translate(948.7,129.6) rotate(40) scale(0.75)"/>
+        <use href="#fl-mid" transform="translate(925.2,125.8) rotate(32) scale(1.13)"/>
+        <use href="#fl-mid" transform="translate(972.4,100.1) rotate(24) scale(0.98)"/>
+        <use href="#fl-mid" transform="translate(1018.9,170.1) rotate(5) scale(1.06)"/>
+        <use href="#fl-mid" transform="translate(1007.1,160.4) rotate(67) scale(1.1)"/>
+        <use href="#fl-mid" transform="translate(1020.2,217.9) rotate(15) scale(0.93)"/>
+        <use href="#fl-mid" transform="translate(1033.8,215.8) rotate(25) scale(1.02)"/>
+        <use href="#fl-mid" transform="translate(1001.6,165.8) rotate(71) scale(1.09)"/>
+        <use href="#fl-mid" transform="translate(1018.4,226.9) rotate(42) scale(0.87)"/>
+        <use href="#fl-mid" transform="translate(1003.2,192.1) rotate(21) scale(0.71)"/>
+        <use href="#fl-mid" transform="translate(977.8,210.8) rotate(15) scale(0.99)"/>
+        <use href="#fl-mid" transform="translate(1028.6,192.2) rotate(0) scale(0.86)"/>
+        <use href="#fl-mid" transform="translate(1019.7,237.4) rotate(61) scale(0.98)"/>
+        <use href="#fl-mid" transform="translate(1023.7,260.4) rotate(56) scale(0.94)"/>
+        <use href="#fl-mid" transform="translate(1013.3,267) rotate(70) scale(0.8)"/>
+        <use href="#fl-mid" transform="translate(1028.9,273.2) rotate(51) scale(0.74)"/>
+        <use href="#fl-mid" transform="translate(1018.7,238.3) rotate(60) scale(0.85)"/>
+        <use href="#fl-mid" transform="translate(1061.8,244.8) rotate(11) scale(0.76)"/>
+        <use href="#fl-mid" transform="translate(868.2,171.2) rotate(28) scale(0.76)"/>
+        <use href="#fl-mid" transform="translate(855.2,199.9) rotate(60) scale(1.08)"/>
+        <use href="#fl-mid" transform="translate(807.6,226.3) rotate(70) scale(0.82)"/>
+        <use href="#fl-mid" transform="translate(789.5,214.2) rotate(32) scale(0.83)"/>
+        <use href="#fl-mid" transform="translate(855.3,215.9) rotate(7) scale(0.93)"/>
+        <use href="#fl-mid" transform="translate(791.7,211.8) rotate(11) scale(1.05)"/>
+        <use href="#fl-mid" transform="translate(877.7,235.8) rotate(23) scale(0.82)"/>
+        <use href="#fl-mid" transform="translate(939.1,215.1) rotate(25) scale(0.93)"/>
+        <use href="#fl-mid" transform="translate(947.5,252.4) rotate(61) scale(1.06)"/>
+        <use href="#fl-mid" transform="translate(890.4,234.3) rotate(29) scale(0.72)"/>
+        <use href="#fl-mid" transform="translate(899,204.9) rotate(1) scale(0.8)"/>
+        <use href="#fl-mid" transform="translate(935.9,228.1) rotate(48) scale(1.08)"/>
+        <use href="#fl-mid" transform="translate(757.7,155.5) rotate(62) scale(0.79)"/>
+        <use href="#fl-mid" transform="translate(721.8,133.5) rotate(38) scale(0.98)"/>
+        <use href="#fl-mid" transform="translate(798.9,140.1) rotate(71) scale(1.07)"/>
+        <use href="#fl-mid" transform="translate(681.4,111.2) rotate(44) scale(0.75)"/>
+        <use href="#fl-mid" transform="translate(671.7,145.6) rotate(61) scale(1)"/>
+        <use href="#fl-mid" transform="translate(690.3,155.5) rotate(9) scale(0.97)"/>
+        <use href="#fl-mid" transform="translate(681.2,148.2) rotate(27) scale(0.77)"/>
+        <use href="#fl-mid" transform="translate(752.9,244) rotate(54) scale(0.94)"/>
+        <use href="#fl-mid" transform="translate(752.2,259.5) rotate(43) scale(0.9)"/>
+        <use href="#fl-mid" transform="translate(711.5,256.2) rotate(39) scale(0.99)"/>
+        <use href="#fl-mid" transform="translate(779.6,274.6) rotate(37) scale(1.08)"/>
+        <use href="#fl-mid" transform="translate(741.2,231.1) rotate(53) scale(1.05)"/>
+        <use href="#fl-mid" transform="translate(654.9,244.3) rotate(35) scale(1.13)"/>
+        <use href="#fl-mid" transform="translate(662.2,286.3) rotate(13) scale(0.8)"/>
+        <use href="#fl-mid" transform="translate(641,267.9) rotate(48) scale(0.89)"/>
+        <use href="#fl-mid" transform="translate(671.6,246.2) rotate(16) scale(1.1)"/>
+        <use href="#fl-mid" transform="translate(655.5,249.2) rotate(12) scale(1)"/>
+        <use href="#fl-mid" transform="translate(622.3,245.1) rotate(5) scale(0.79)"/>
+        <use href="#fl-mid" transform="translate(677.4,337.1) rotate(46) scale(0.86)"/>
+        <use href="#fl-mid" transform="translate(695.7,354) rotate(42) scale(1.14)"/>
+        <use href="#fl-mid" transform="translate(696.6,358.8) rotate(23) scale(1.15)"/>
+        <use href="#fl-mid" transform="translate(704.6,367.6) rotate(32) scale(0.97)"/>
+        <use href="#fl-mid" transform="translate(790.6,380) rotate(27) scale(0.75)"/>
+        <use href="#fl-mid" transform="translate(837.2,420.7) rotate(37) scale(0.83)"/>
+        <use href="#fl-mid" transform="translate(820.2,365.1) rotate(69) scale(0.74)"/>
+        <use href="#fl-mid" transform="translate(805.7,402.4) rotate(41) scale(0.8)"/>
+        <use href="#fl-mid" transform="translate(755.9,383.8) rotate(46) scale(0.91)"/>
+        <use href="#fl-mid" transform="translate(746.6,414.8) rotate(27) scale(0.74)"/>
+        <use href="#fl-mid" transform="translate(764.2,422.7) rotate(54) scale(0.96)"/>
+        <use href="#fl-mid" transform="translate(750.5,399.3) rotate(10) scale(1.14)"/>
+        <use href="#fl-mid" transform="translate(750.9,452.9) rotate(44) scale(1.1)"/>
+        <use href="#fl-mid" transform="translate(764.4,469.4) rotate(68) scale(1.06)"/>
+        <use href="#fl-mid" transform="translate(740.9,462.9) rotate(46) scale(1.05)"/>
+      </g>
+
+      <!-- Layer 4: Foreground Sunlit/Moonlit Blossoms, Leaves & Buds -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-0.55 960 480; 0.75 960 480; -0.55 960 480" dur="8.2s" repeatCount="indefinite"/>
+        <use href="#fl-light" transform="translate(889.5,95.4) rotate(12) scale(0.81)"/>
+        <use href="#fl-light" transform="translate(930.1,118.6) rotate(57) scale(0.89)"/>
+        <use href="#young-leaf" transform="translate(933.1,120.6) rotate(-57) scale(0.85)"/>
+        <use href="#bud" transform="translate(932.1,112.4) rotate(68)"/>
+        <use href="#bud" transform="translate(895.3,138.9) rotate(25)"/>
+        <use href="#bud" transform="translate(892.6,126.5) rotate(72)"/>
+        <use href="#bud" transform="translate(883.1,124.6) rotate(37)"/>
+        <use href="#bud" transform="translate(990.4,99.1) rotate(-68)"/>
+        <use href="#bud" transform="translate(962.4,127.8) rotate(-95)"/>
+        <use href="#bud" transform="translate(922.8,103.7) rotate(-77)"/>
+        <use href="#bud" transform="translate(948,186) rotate(-107)"/>
+        <use href="#fl-light" transform="translate(1011.3,212.1) rotate(19) scale(0.93)"/>
+        <use href="#fl-light" transform="translate(961.8,210.7) rotate(47) scale(0.84)"/>
+        <use href="#fl-light" transform="translate(1015,221.4) rotate(7) scale(0.78)"/>
+        <use href="#fl-light" transform="translate(1003.8,263.4) rotate(36) scale(0.7)"/>
+        <use href="#fl-light" transform="translate(1045.1,236.8) rotate(65) scale(0.95)"/>
+        <use href="#young-leaf" transform="translate(1048.1,238.8) rotate(54) scale(0.85)"/>
+        <use href="#bud" transform="translate(1025.2,240.3) rotate(-94)"/>
+        <use href="#bud" transform="translate(835.7,235.5) rotate(7)"/>
+        <use href="#fl-light" transform="translate(830.9,165.8) rotate(48) scale(0.87)"/>
+        <use href="#fl-light" transform="translate(857.9,167.9) rotate(67) scale(1.04)"/>
+        <use href="#young-leaf" transform="translate(860.9,169.9) rotate(36) scale(0.85)"/>
+        <use href="#fl-light" transform="translate(857.5,190.2) rotate(51) scale(1.12)"/>
+        <use href="#fl-light" transform="translate(864.9,194.7) rotate(19) scale(0.87)"/>
+        <use href="#fl-light" transform="translate(890.7,230.2) rotate(9) scale(0.96)"/>
+        <use href="#bud" transform="translate(893.2,227.3) rotate(13)"/>
+        <use href="#fl-light" transform="translate(870.1,170.7) rotate(3) scale(0.93)"/>
+        <use href="#fl-light" transform="translate(822.6,200.4) rotate(10) scale(0.89)"/>
+        <use href="#fl-light" transform="translate(783.4,210.6) rotate(30) scale(0.74)"/>
+        <use href="#bud" transform="translate(900.6,206.2) rotate(87)"/>
+        <use href="#fl-light" transform="translate(876.5,220) rotate(62) scale(0.7)"/>
+        <use href="#fl-light" transform="translate(920.9,225) rotate(8) scale(0.84)"/>
+        <use href="#young-leaf" transform="translate(923.9,227) rotate(-28) scale(0.85)"/>
+        <use href="#bud" transform="translate(916.9,219.5) rotate(-84)"/>
+        <use href="#bud" transform="translate(935.8,216.5) rotate(108)"/>
+        <use href="#fl-light" transform="translate(944.3,218.8) rotate(6) scale(1.16)"/>
+        <use href="#young-leaf" transform="translate(947.3,220.8) rotate(46) scale(0.85)"/>
+        <use href="#bud" transform="translate(868.1,249.8) rotate(-9)"/>
+        <use href="#bud" transform="translate(930.6,226.2) rotate(-101)"/>
+        <use href="#fl-light" transform="translate(719,172.6) rotate(22) scale(1.09)"/>
+        <use href="#fl-light" transform="translate(751.1,132.1) rotate(13) scale(1.2)"/>
+        <use href="#young-leaf" transform="translate(754.1,134.1) rotate(-16) scale(0.85)"/>
+        <use href="#bud" transform="translate(764.7,142) rotate(-96)"/>
+        <use href="#fl-light" transform="translate(723.3,163.8) rotate(5) scale(1.09)"/>
+        <use href="#fl-light" transform="translate(800.2,149.9) rotate(3) scale(0.74)"/>
+        <use href="#bud" transform="translate(781.6,178.3) rotate(52)"/>
+        <use href="#fl-light" transform="translate(794.4,157.4) rotate(51) scale(1.18)"/>
+        <use href="#young-leaf" transform="translate(797.4,159.4) rotate(-5) scale(0.85)"/>
+        <use href="#fl-light" transform="translate(782.3,140.4) rotate(63) scale(0.99)"/>
+        <use href="#young-leaf" transform="translate(785.3,142.4) rotate(-56) scale(0.85)"/>
+        <use href="#fl-light" transform="translate(653.6,132.4) rotate(32) scale(0.83)"/>
+        <use href="#young-leaf" transform="translate(656.6,134.4) rotate(-23) scale(0.85)"/>
+        <use href="#bud" transform="translate(673.9,153.8) rotate(23)"/>
+        <use href="#fl-light" transform="translate(662,131.2) rotate(22) scale(0.87)"/>
+        <use href="#young-leaf" transform="translate(665,133.2) rotate(-55) scale(0.85)"/>
+        <use href="#fl-light" transform="translate(790.3,274.5) rotate(46) scale(1.04)"/>
+        <use href="#bud" transform="translate(788.7,278.8) rotate(24)"/>
+        <use href="#fl-light" transform="translate(763.5,241.1) rotate(4) scale(0.76)"/>
+        <use href="#fl-light" transform="translate(703.3,288.7) rotate(10) scale(1.17)"/>
+        <use href="#fl-light" transform="translate(683.1,270.6) rotate(39) scale(0.76)"/>
+        <use href="#bud" transform="translate(712.8,249.4) rotate(-22)"/>
+        <use href="#fl-light" transform="translate(730,275.9) rotate(40) scale(0.83)"/>
+        <use href="#bud" transform="translate(732.3,278.4) rotate(-92)"/>
+        <use href="#fl-light" transform="translate(742.6,245.8) rotate(67) scale(0.75)"/>
+        <use href="#young-leaf" transform="translate(745.6,247.8) rotate(11) scale(0.85)"/>
+        <use href="#bud" transform="translate(747.9,238.2) rotate(94)"/>
+        <use href="#fl-light" transform="translate(764.2,272.2) rotate(8) scale(1.08)"/>
+        <use href="#fl-light" transform="translate(714.2,285.9) rotate(30) scale(1.16)"/>
+        <use href="#fl-light" transform="translate(714.2,259.2) rotate(63) scale(1.09)"/>
+        <use href="#fl-light" transform="translate(683.4,262.3) rotate(41) scale(1.17)"/>
+        <use href="#bud" transform="translate(638.1,292.4) rotate(-46)"/>
+        <use href="#bud" transform="translate(642.2,240.5) rotate(-120)"/>
+        <use href="#fl-light" transform="translate(687.8,273.1) rotate(10) scale(1.09)"/>
+        <use href="#young-leaf" transform="translate(690.8,275.1) rotate(3) scale(0.85)"/>
+        <use href="#fl-light" transform="translate(697.6,362) rotate(57) scale(1.07)"/>
+        <use href="#fl-light" transform="translate(700,356.3) rotate(44) scale(1.04)"/>
+        <use href="#fl-light" transform="translate(726.3,343.8) rotate(60) scale(0.95)"/>
+        <use href="#bud" transform="translate(691.6,365.6) rotate(-19)"/>
+        <use href="#fl-light" transform="translate(704.3,327.4) rotate(44) scale(0.86)"/>
+        <use href="#bud" transform="translate(697.5,329.6) rotate(13)"/>
+        <use href="#fl-light" transform="translate(844.1,413.2) rotate(17) scale(1.11)"/>
+        <use href="#young-leaf" transform="translate(847.1,415.2) rotate(57) scale(0.85)"/>
+        <use href="#fl-light" transform="translate(796.1,392.7) rotate(27) scale(0.68)"/>
+        <use href="#bud" transform="translate(831,425.6) rotate(43)"/>
+        <use href="#fl-light" transform="translate(823.7,402.3) rotate(33) scale(0.76)"/>
+        <use href="#bud" transform="translate(748.1,381.9) rotate(15)"/>
+        <use href="#fl-light" transform="translate(769.8,405) rotate(51) scale(0.8)"/>
+        <use href="#fl-light" transform="translate(711.2,401.8) rotate(10) scale(1.21)"/>
+        <use href="#young-leaf" transform="translate(714.2,403.8) rotate(-30) scale(0.85)"/>
+        <use href="#fl-light" transform="translate(754.4,420.2) rotate(18) scale(0.76)"/>
+        <use href="#young-leaf" transform="translate(757.4,422.2) rotate(-20) scale(0.85)"/>
+        <use href="#bud" transform="translate(749.4,413.6) rotate(119)"/>
+        <use href="#bud" transform="translate(758.2,419.7) rotate(-70)"/>
+        <use href="#fl-light" transform="translate(760.4,385.8) rotate(58) scale(0.93)"/>
+        <use href="#young-leaf" transform="translate(763.4,387.8) rotate(-52) scale(0.85)"/>
+        <use href="#bud" transform="translate(769.4,418.7) rotate(-57)"/>
+        <use href="#fl-light" transform="translate(710.2,396) rotate(56) scale(1.19)"/>
+        <use href="#bud" transform="translate(716.6,401.9) rotate(-59)"/>
+        <use href="#fl-light" transform="translate(774.1,444.3) rotate(71) scale(0.99)"/>
+        <use href="#young-leaf" transform="translate(777.1,446.3) rotate(49) scale(0.85)"/>
+        <use href="#bud" transform="translate(768.6,436.9) rotate(18)"/>
+        <use href="#fl-light" transform="translate(758.6,455.8) rotate(25) scale(0.86)"/>
+        <use href="#bud" transform="translate(754.6,453.8) rotate(45)"/>
+        <use href="#fl-light" transform="translate(760.5,448.8) rotate(39) scale(0.79)"/>
+      </g>
+    </g>
+
+    <!-- ==================== ANIMATED FALLING & WIND-SWEPT SAKURA PETALS ==================== -->
+    <g opacity="0.45">
+      <g><animateTransform attributeName="transform" type="translate" values="865 155; 1088 45" dur="7.5s" begin="-1.2s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(0.65)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="3.5s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="895 170; 1090 78" dur="8.2s" begin="-4.1s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.58)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="4.2s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="920 190; 1092 108" dur="6.8s" begin="-2.5s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(0.72)"><animateTransform attributeName="transform" type="rotate" values="45; 405" dur="3.8s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="880 140; 1085 38" dur="9.0s" begin="-5.8s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(0.55)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="4.6s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="945 215; 1092 135" dur="7.2s" begin="-0.8s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.62)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="3.9s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="905 155; 1088 60" dur="8.5s" begin="-6.4s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(0.68)"><animateTransform attributeName="transform" type="rotate" values="90; 450" dur="4.1s" repeatCount="indefinite" additive="sum"/></use></g>
+    </g>
+    <g opacity="0.38">
+      <g><animateTransform attributeName="transform" type="translate" values="816 120; 549 735" dur="17.3s" begin="-7.6s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.7)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="9.4s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="963 142; 629 735" dur="18s" begin="-11.1s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.7)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="8.6s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="892 194; 630 735" dur="16.4s" begin="-1.2s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.83)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="9.2s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="666 105; 280 735" dur="19.9s" begin="-2s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.66)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="7.6s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="853 41; 558 735" dur="16.6s" begin="-1.4s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.71)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="7.3s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="772 52; 422 735" dur="16.2s" begin="-4.6s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.79)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="8.2s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="968 102; 722 735" dur="18.7s" begin="-1.8s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.84)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="7.7s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="748 111; 415 735" dur="15.7s" begin="-15.2s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.73)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="7.3s" repeatCount="indefinite" additive="sum"/></use></g>
+    </g>
+    <g opacity="0.65">
+      <g><animateTransform attributeName="transform" type="translate" values="692 90; 438 735" dur="11.4s" begin="-6.9s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(0.92)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="4.8s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="881 102; 659 735" dur="12.4s" begin="-5.1s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(0.93)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="7s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="971 140; 785 735" dur="13.9s" begin="-4.8s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.9)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="4.8s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="666 263; 453 735" dur="9.5s" begin="-9.2s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(0.91)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="4.4s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="901 220; 693 735" dur="10.1s" begin="0s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(0.92)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="7s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="998 97; 683 735" dur="13.2s" begin="-4.6s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(0.93)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="5.5s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="694 223; 482 735" dur="13.3s" begin="-6.4s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(1.02)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="6.2s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="1048 178; 817 735" dur="12.9s" begin="-1s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(0.83)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="4.7s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="772 105; 541 735" dur="13s" begin="-1.8s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(1.2)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="4.2s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="861 61; 618 735" dur="11.8s" begin="-11.7s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(1.19)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="4.3s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="730 75; 533 735" dur="9.5s" begin="-7.2s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(1.19)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="7s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="726 42; 499 735" dur="12.2s" begin="-5.1s" repeatCount="indefinite"/><use href="#petal-2" transform="scale(1.07)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="6.5s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="728 245; 474 735" dur="14.6s" begin="-11.4s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(1.04)"><animateTransform attributeName="transform" type="rotate" values="0; 360" dur="4.9s" repeatCount="indefinite" additive="sum"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="1042 175; 857 735" dur="10.6s" begin="-4.5s" repeatCount="indefinite"/><use href="#petal-1" transform="scale(1.04)"><animateTransform attributeName="transform" type="rotate" values="0; -360" dur="5.3s" repeatCount="indefinite" additive="sum"/></use></g>
+    </g>
+
+    <!-- Git Bash / Mintty Title Bar -->
+    <rect width="1080" height="36" fill="#1b1f27"/>
+    <line x1="0" y1="36" x2="1080" y2="36" stroke="#2d333b" stroke-width="1"/>
+
+    <!-- Git Bash Icon (left) -->
+    <g transform="translate(14, 9)">
+      <rect x="2" y="2" width="14" height="14" rx="2" transform="rotate(45 9 9)" fill="#f05032"/>
+      <circle cx="9" cy="6.5" r="1.5" fill="#fff"/>
+      <circle cx="9" cy="12" r="1.5" fill="#fff"/>
+      <circle cx="12.5" cy="9.5" r="1.5" fill="#fff"/>
+      <path d="M9 6.5 L9 12 M9 8 L12.5 9.5" stroke="#fff" stroke-width="1.2"/>
+    </g>
+
+    <!-- Title Bar Text -->
+    <text x="42" y="23" class="title-text" fill="#c9d1d9">MINGW64:/c/Users/sn00rlaxx/sakura-garden</text>
+
+    <!-- Windows Terminal / Mintty Window Controls (Right) -->
+    <g stroke="#8b949e" stroke-width="1.3" fill="none">
+      <!-- Minimize -->
+      <line x1="964" y1="19" x2="976" y2="19"/>
+      <!-- Maximize -->
+      <rect x="1008" y="13" width="10" height="10"/>
+      <!-- Close -->
+      <line x1="1050" y1="13" x2="1060" y2="23"/>
+      <line x1="1060" y1="13" x2="1050" y2="23"/>
+    </g>
+
+    <!-- Subtle Terminal Scrollbar -->
+    <rect x="1066" y="36" width="14" height="684" fill="#131720"/>
+    <rect x="1069" y="48" width="8" height="180" rx="4" fill="#2d333b"/>
+
+    <!-- ==================== TERMINAL BUFFER ==================== -->
+
+    <!-- Prompt 1 -->
+    <text x="24" y="68" class="term" xml:space="preserve"><tspan fill="#8be0aa">minhng9907@sakura-garden</tspan> <tspan fill="#d4a9ff">MINGW64</tspan> <tspan fill="#ffcf7e">~/sakura-garden</tspan> <tspan fill="#82caff">(main)</tspan></text>
+    <text x="24" y="90" class="term" xml:space="preserve"><tspan fill="#f4a0ca">$</tspan> <tspan fill="#e6edf3">./profile.sh --sakura</tspan></text>
+
+    <!-- ASCII Sakura + Fetch Info -->
+    <text x="24" y="122" class="term" xml:space="preserve"><tspan fill="#f5a6ce">        . * .  _  . * .       </tspan>  <tspan fill="#f2a2ca" font-weight="bold">sn00rlaxx</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#8be0aa" font-weight="bold">sakura-garden</tspan></text>
+    <text x="24" y="142" class="term" xml:space="preserve"><tspan fill="#f5a6ce">      *  / \ / \  *          </tspan>  <tspan fill="#3d444d">-----------------------------</tspan></text>
+    <text x="24" y="162" class="term" xml:space="preserve"><tspan fill="#f5a6ce">     (  (   </tspan><tspan fill="#ffd078">o</tspan><tspan fill="#f5a6ce">   )  )         </tspan>  <tspan fill="#82caff">Name</tspan><tspan fill="#8b949e">    : </tspan><tspan fill="#f5f0f7">Nguyen Duy Minh</tspan></text>
+    <text x="24" y="182" class="term" xml:space="preserve"><tspan fill="#f5a6ce">      *  \ / \ /  *          </tspan>  <tspan fill="#82caff">Role</tspan><tspan fill="#8b949e">    : </tspan><tspan fill="#ffdc8d">Full Stack Developer</tspan></text>
+    <text x="24" y="202" class="term" xml:space="preserve"><tspan fill="#8bd49b">        \ | | /              </tspan>  <tspan fill="#82caff">Mode</tspan><tspan fill="#8b949e">    : </tspan><tspan fill="#f7d4e5">Ideas -> code -> bloom</tspan></text>
+    <text x="24" y="222" class="term" xml:space="preserve"><tspan fill="#8bd49b">         \| |/   _           </tspan>  <tspan fill="#82caff">Motto</tspan><tspan fill="#8b949e">   : </tspan><tspan fill="#93d8f3">One commit at a time *</tspan></text>
+    <text x="24" y="242" class="term" xml:space="preserve"><tspan fill="#8bd49b">          | |  _( )_         </tspan>  <tspan fill="#82caff">Focus</tspan><tspan fill="#8b949e">   : </tspan><tspan fill="#e6edf3">Web &amp; app development</tspan></text>
+    <text x="24" y="262" class="term" xml:space="preserve"><tspan fill="#8bd49b">        __| |_/ /_\          </tspan>  <tspan fill="#82caff">Status</tspan><tspan fill="#8b949e">  : </tspan><tspan fill="#8be0aa">● ONLINE</tspan></text>
+
+    <!-- Terminal Color Swatches -->
+    <g transform="translate(298, 276)">
+      <rect x="0" y="0" width="22" height="12" fill="#1b1f27"/>
+      <rect x="22" y="0" width="22" height="12" fill="#f4a0ca"/>
+      <rect x="44" y="0" width="22" height="12" fill="#8be0aa"/>
+      <rect x="66" y="0" width="22" height="12" fill="#ffcf7e"/>
+      <rect x="88" y="0" width="22" height="12" fill="#82caff"/>
+      <rect x="110" y="0" width="22" height="12" fill="#d5a8ff"/>
+      <rect x="132" y="0" width="22" height="12" fill="#93d8f3"/>
+      <rect x="154" y="0" width="22" height="12" fill="#e6edf3"/>
+    </g>
+
+    <!-- Prompt 2: ls toolkit -->
+    <text x="24" y="324" class="term" xml:space="preserve"><tspan fill="#8be0aa">minhng9907@sakura-garden</tspan> <tspan fill="#d4a9ff">MINGW64</tspan> <tspan fill="#ffcf7e">~/sakura-garden</tspan> <tspan fill="#82caff">(main)</tspan></text>
+    <text x="24" y="346" class="term" xml:space="preserve"><tspan fill="#f4a0ca">$</tspan> <tspan fill="#e6edf3">ls -lh toolkit/</tspan></text>
+
+    <text x="24" y="376" class="term" xml:space="preserve"><tspan fill="#8b949e">drwxr-xr-x  </tspan><tspan fill="#8be0aa">python/     </tspan><tspan fill="#8be0aa">[████████████████░░░░]</tspan>  <tspan fill="#8be0aa">.py</tspan></text>
+    <text x="24" y="400" class="term" xml:space="preserve"><tspan fill="#8b949e">drwxr-xr-x  </tspan><tspan fill="#ffd17d">javascript/ </tspan><tspan fill="#f4a0ca">[██████████████████░░]</tspan>  <tspan fill="#f3a2c9">.js</tspan></text>
+    <text x="24" y="424" class="term" xml:space="preserve"><tspan fill="#8b949e">drwxr-xr-x  </tspan><tspan fill="#83d5ff">flutter/    </tspan><tspan fill="#82caff">[██████████████░░░░░░]</tspan>  <tspan fill="#83d5ff">.dart</tspan></text>
+    <text x="24" y="448" class="term" xml:space="preserve"><tspan fill="#8b949e">drwxr-xr-x  </tspan><tspan fill="#d5a8ff">c++/        </tspan><tspan fill="#d5a8ff">[████████████░░░░░░░░]</tspan>  <tspan fill="#d5a8ff">.cpp</tspan></text>
+
+    <!-- Prompt 3: git status -->
+    <text x="24" y="498" class="term" xml:space="preserve"><tspan fill="#8be0aa">minhng9907@sakura-garden</tspan> <tspan fill="#d4a9ff">MINGW64</tspan> <tspan fill="#ffcf7e">~/sakura-garden</tspan> <tspan fill="#82caff">(main)</tspan></text>
+    <text x="24" y="520" class="term" xml:space="preserve"><tspan fill="#f4a0ca">$</tspan> <tspan fill="#e6edf3">git status --short</tspan></text>
+    <text x="24" y="544" class="term" xml:space="preserve"><tspan fill="#8be0aa"> M </tspan><tspan fill="#e6edf3">learning.md   </tspan><tspan fill="#6e7681"># Learning</tspan></text>
+    <text x="24" y="566" class="term" xml:space="preserve"><tspan fill="#ffd17d"> A </tspan><tspan fill="#e6edf3">projects/     </tspan><tspan fill="#6e7681"># Building</tspan></text>
+    <text x="24" y="588" class="term" xml:space="preserve"><tspan fill="#82caff"> U </tspan><tspan fill="#e6edf3">skills.log    </tspan><tspan fill="#6e7681"># Improving</tspan></text>
+
+    <!-- Prompt 4: echo -->
+    <text x="24" y="624" class="term" xml:space="preserve"><tspan fill="#8be0aa">minhng9907@sakura-garden</tspan> <tspan fill="#d4a9ff">MINGW64</tspan> <tspan fill="#ffcf7e">~/sakura-garden</tspan> <tspan fill="#82caff">(main)</tspan></text>
+    <text x="24" y="646" class="term" xml:space="preserve"><tspan fill="#f4a0ca">$</tspan> <tspan fill="#e6edf3">echo "Thanks for visiting! Have a lovely day!"</tspan></text>
+    <text x="24" y="668" class="term" xml:space="preserve"><tspan fill="#f5c6dc">Thanks for visiting! Have a lovely day!</tspan> <tspan fill="#6e7681"># SLOW AND STEADY · KEEP GROWING</tspan></text>
+
+    <!-- Prompt 5: Active Cursor -->
+    <text x="24" y="698" class="term" xml:space="preserve"><tspan fill="#8be0aa">minhng9907@sakura-garden</tspan> <tspan fill="#d4a9ff">MINGW64</tspan> <tspan fill="#ffcf7e">~/sakura-garden</tspan> <tspan fill="#82caff">(main)</tspan> <tspan fill="#f4a0ca">$</tspan> <tspan fill="#f4a0ca" class="cursor">█</tspan></text>
+  </g>
+</svg>
