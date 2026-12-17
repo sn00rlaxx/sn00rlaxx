@@ -1,6 +1,6 @@
 <!-- Anime-inspired GitHub profile for @sn00rlaxx -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:160f1c,45:3c2138,100:cf6b9e&text=Nguyen%20Duy%20Minh&fontColor=fff2fa&fontSize=48&fontAlignY=38&desc=CODE%20%E2%9C%A7%20CREATE%20%E2%9C%A7%20BLOOM&descAlignY=62&descSize=16" alt="Nguyen Duy Minh — Coding" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:160f1c,45:3c2138,100:cf6b9e&text=Nguyen%20Duy%20Minh&fontColor=fff2fa&fontSize=48&fontAlignY=38&desc=CODE%20%E2%9C%A7%20CREATE%20%E2%9C%A7%20BLOOM&descAlignY=62&descSize=16" alt="Nguyen Duy Minh — Code, Create, Bloom" />
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=500&size=17&duration=3000&pause=1000&color=FF8FB9&center=true&vCenter=true&width=550&lines=Developer+in+progress+%E2%9C%BF;Curious+by+nature%2C+building+one+commit+at+a+time" alt="Developer in progress; curious by nature, building one commit at a time" />
   <br /><br />
@@ -26,9 +26,5 @@
   <a href="https://instagram.com/sn00rlax._/"><img src="https://img.shields.io/badge/Instagram-FF8738?style=for-the-badge&logo=instagram&logoColor=111111" alt="Instagram" /></a>
 </div>
 <div align="center">
-  <br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:cf6b9e,55:3c2138,100:160f1c" alt="Sakura night footer" />
   <sub>Made with curiosity and a little sakura ✿</sub>
 </div>
-
-
