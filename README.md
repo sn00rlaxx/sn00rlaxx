@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./sakura-banner.svg" width="100%" alt="Animated sakura banner with Nguyen Duy Minh, Full Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=2800&pause=700&color=F3A4CA&center=true&vCenter=true&width=680&lines=Nguyen+Duy+Minh+%F0%9F%8C%B8;Full+Stack+Developer+%E2%9C%A8;Welcome+to+my+little+corner+of+GitHub+%F0%9F%8C%99" alt="Animated introduction" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=2800&pause=700&color=F3A4CA&center=true&vCenter=true&width=680&lines=Nguyen+Duy+Minh+%F0%9F%8C%B8;Building+with+curiosity+%E2%9C%A8;Welcome+to+my+little+corner+of+GitHub+%F0%9F%8C%99" alt="Animated introduction" />
 
 <br/>
 
@@ -13,6 +13,8 @@
 `🌸`　`🌙`　`🌸`　`🌙`　`🌸`
 
 </div>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=2800&pause=700&color=F3A4CA&center=true&vCenter=true&width=680&lines=Full+Stack+Developer+%F0%9F%8C%B8;Building+with+curiosity+%E2%9C%A8;Welcome+to+my+little+corner+of+GitHub+%F0%9F%8C%99" alt="Animated role and introduction" />
 
 ## 🌷 About me
 
@@ -65,6 +67,8 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:d978a8,100:120e18&section=footer" alt="Sakura wave footer" />
 
 </div>
+
+
 
 
 
