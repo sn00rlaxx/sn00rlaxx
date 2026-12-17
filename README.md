@@ -16,22 +16,11 @@
 
 ## 🌷 About me
 
-```bash
-minhng9907@ sakura-garden MINGW64 ~
-Information
-Nguyen Xuan Duy Minh - sn00rlax - Awaken
-18+
-University of Transport Technology
+<div align="center">
 
-Role
-Full Stack Developer
+<img src="./assets/about-sakura.svg" width="100%" alt="Colorful Git Bash style sakura introduction" />
 
-Toolkit
-python/  javascript/  flutter/  cpp/
-
-$ echo "Thanks for visiting 🌸"
-Thanks for visiting 🌸
-```
+</div>
 ## 🌸 Find me around the web
 
 <div align="center">
@@ -76,4 +65,5 @@ Thanks for visiting 🌸
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:d978a8,100:120e18&section=footer" alt="Sakura wave footer" />
 
 </div>
+
 
