@@ -12,7 +12,6 @@
 
 ✧ ˚₊‧ 🌸 ‧₊˚ ✧　☾　✧ ˚₊‧ 🌸 ‧₊˚ ✧
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjd4czBsOGE4ZXdkYms1MnZ3YjV6aW15cDdtZWVlOHFld2R1djJhYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FWtVYDHIxgGgE/giphy.gif" width="360" alt="Animated sakura scene" />
 
 </div>
 
