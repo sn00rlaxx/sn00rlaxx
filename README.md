@@ -2,7 +2,7 @@
 
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Kaushan+Script&weight=700&size=40&height=86&duration=2600&pause=850&color=F7A6CD&center=true&vCenter=true&width=960&lines=%E2%9C%BF+Nguyen+Duy+Minh+%F0%9F%8C%B8;Building+with+curiosity+%E2%9C%A8;Welcome+to+my+little+corner+of+GitHub+%F0%9F%8C%99&repeat=true" alt="Animated sakura name and introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Kaushan+Script&weight=700&size=40&height=86&duration=2600&pause=850&color=F7A6CD&center=true&vCenter=true&width=960&lines=%E2%9C%BF+Nguyen+Duy+Minh+%F0%9F%8C%B8;Ideas+in+motion+%E2%9C%A6+code+in+bloom;Welcome+to+my+sakura+garden+%F0%9F%8C%B8&repeat=true" alt="Animated sakura name and introduction" />
 
 <br/>
 
@@ -10,11 +10,11 @@
 
 <br/><br/>
 
-`🌸`　`🌙`　`🌸`　`🌙`　`🌸`
+✧ ˚₊‧ 🌸 ‧₊˚ ✧　☾　✧ ˚₊‧ 🌸 ‧₊˚ ✧
 
 </div>
 
-
+<img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=36&height=70&duration=2800&pause=700&color=F3A4CA&center=true&vCenter=true&width=880&lines=Full+Stack+Developer+%F0%9F%8C%B8;Building+with+curiosity+%E2%9C%A8;Welcome+to+my+little+corner+of+GitHub+%F0%9F%8C%99" alt="Animated role and introduction" />
 
 ## 🌷 About me
 
@@ -67,6 +67,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:d978a8,100:120e18&section=footer" alt="Sakura wave footer" />
 
 </div>
+
 
 
 
