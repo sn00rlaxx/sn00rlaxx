@@ -14,8 +14,6 @@
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=2800&pause=700&color=F3A4CA&center=true&vCenter=true&width=680&lines=Full+Stack+Developer+%F0%9F%8C%B8;Building+with+curiosity+%E2%9C%A8;Welcome+to+my+little+corner+of+GitHub+%F0%9F%8C%99" alt="Animated role and introduction" />
-
 ## 🌷 About me
 
 <div align="center">
