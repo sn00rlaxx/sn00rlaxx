@@ -48,3 +48,12 @@
 <img src="https://capsule-render.vercel.app/api?type=wave&height=100&color=0:cf6b9e,100:160f1c&section=footer" alt="Sakura wave footer" />
 
 </div>
+
+
+
+
+
+
+
+
+
