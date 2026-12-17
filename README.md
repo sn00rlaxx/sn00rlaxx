@@ -12,6 +12,8 @@
 
 ✧ ˚₊‧ 🌸 ‧₊˚ ✧　☾　✧ ˚₊‧ 🌸 ‧₊˚ ✧
 
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjd4czBsOGE4ZXdkYms1MnZ3YjV6aW15cDdtZWVlOHFld2R1djJhYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FWtVYDHIxgGgE/giphy.gif" width="360" alt="Animated sakura scene" />
+
 </div>
 
 
@@ -23,6 +25,7 @@
 <img src="./about-sakura.svg" width="100%" alt="Colorful Git Bash style sakura introduction" />
 
 </div>
+
 ## 🌸 Find me around the web
 
 <div align="center">
@@ -56,16 +59,17 @@
 <a href="https://leetcode.com/u/awakenutt/"><img src="https://img.shields.io/badge/LeetCode-awakenutt-f5a1ca?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode profile: awakenutt" /></a>
 
 </div>
+
 ## 📊 GitHub garden
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sn00rlaxx&show_icons=true&hide_border=true&bg_color=120e18&title_color=f3a4ca&text_color=f4edf4&icon_color=d978a8&ring_color=f3a4ca" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sn00rlaxx&layout=compact&hide_border=true&bg_color=120e18&title_color=f3a4ca&text_color=f4edf4" alt="Most used languages" />
+<img height="210" src="https://github-readme-stats.vercel.app/api?username=sn00rlaxx&show_icons=true&hide_border=true&bg_color=120e18&title_color=f3a4ca&text_color=f4edf4&icon_color=d978a8&ring_color=f3a4ca" alt="GitHub statistics" />
+<img height="210" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sn00rlaxx&layout=compact&hide_border=true&bg_color=120e18&title_color=f3a4ca&text_color=f4edf4" alt="Most used languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=sn00rlaxx&hide_border=true&background=120e18&ring=f3a4ca&fire=d978a8&currStreakLabel=f3a4ca&sideLabels=f4edf4&currStreakNum=f4edf4&sideNums=f4edf4&dates=b8aab8" alt="GitHub contribution streak" />
+<img height="210" src="https://streak-stats.demolab.com?user=sn00rlaxx&hide_border=true&background=120e18&ring=f3a4ca&fire=d978a8&currStreakLabel=f3a4ca&sideLabels=f4edf4&currStreakNum=f4edf4&sideNums=f4edf4&dates=b8aab8" alt="GitHub contribution streak" />
 
 </div>
 
@@ -76,6 +80,8 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:d978a8,100:120e18&section=footer" alt="Sakura wave footer" />
 
 </div>
+
+
 
 
 
