@@ -16,20 +16,20 @@
 
 ## 🌷 About me
 
-```console
+```bash
+minh@ sakura-garden MINGW64 ~
 $ whoami
-> Nguyen Xuan Duy Minh — Full Stack Developer
+Nguyen Xuan Duy Minh
 
-$ cat interests.txt
-> Building for the web • Exploring app development • Learning by making
+$ cat role.txt
+Full Stack Developer
 
 $ ls toolkit/
-> python/  javascript/  flutter/  cpp/
+python/  javascript/  flutter/  cpp/
 
-$ echo "current_mood"
-> Creating something a little better every day 🌸
+$ echo "Thanks for visiting 🌸"
+Thanks for visiting 🌸
 ```
-
 ## 🌸 Find me around the web
 
 <div align="center">
@@ -74,3 +74,4 @@ $ echo "current_mood"
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:d978a8,100:120e18&section=footer" alt="Sakura wave footer" />
 
 </div>
+
