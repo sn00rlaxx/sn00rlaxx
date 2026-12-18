@@ -2,7 +2,7 @@
 
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Kaushan+Script&weight=700&size=40&height=86&duration=2600&pause=850&color=F7A6CD&center=true&vCenter=true&width=960&lines=%E2%9C%BF+Nguyen+Duy+Minh+%F0%9F%8C%B8;Full+Stack+Developer+%E2%9C%A8;Ideas+in+motion%2C+code+in+bloom&repeat=true" alt="Animated sakura name and introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Kaushan+Script&weight=700&size=40&height=86&duration=2600&pause=850&color=F7A6CD&center=true&vCenter=true&width=960&lines=%E2%9C%BF+Nguyen+Duy+Minh+%F0%9F%8C%B8;Full+Stack+Developer+%E2%9C%A8;Ideas+in+motion%2C+code+in+bloom&repeat=true" alt="gioithieu" />
 
 <br/>
 
@@ -21,7 +21,7 @@
 
 <div align="center">
 
-<img src="./about-sakura.svg" width="100%" alt="Colorful Git Bash style sakura introduction" />
+<img src="./about-sakura.svg" width="100%" alt="about me" />
 
 </div>
 
