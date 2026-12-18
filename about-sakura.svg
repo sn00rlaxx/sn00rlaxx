@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720" role="img" aria-labelledby="title desc">
-  <title id="title">Nguyen Duy Minh — Git Bash Terminal Profile</title>
+  <title id="title">about me profile</title>
   <desc id="desc">hehe</desc>
   <defs>
     <style>
@@ -114,7 +114,7 @@
     <path id="petal-1" d="M0,-6.5 C3.8,-4 4.2,2.5 0,6.5 C-4.2,2.5 -3.8,-4 0,-6.5 Z" fill="url(#petalLight)"/>
     <path id="petal-2" d="M0,-5.5 C3.2,-3.2 3.5,2 0,5.5 C-3.5,2 -3.2,-3.2 0,-5.5 Z" fill="url(#petalMid)"/>
 
-    <!-- Anime Cel-Shaded Blossom Cloud Puff -->
+    <!-- mây hoa đằng sau -->
     <g id="anime-puff">
       <circle cx="0" cy="0" r="24"/>
       <circle cx="-18" cy="7" r="19"/>
@@ -123,7 +123,7 @@
       <circle cx="12" cy="-13" r="18"/>
       <circle cx="0" cy="14" r="17"/>
     </g>
-    <!-- Hanging Blossom Cluster -->
+    <!-- hoa anh dao -->
     <g id="hang-cluster">
       <path d="M0,0 Q2,18 -2,36" fill="none" stroke="#3d2634" stroke-width="1.2"/>
       <use href="#fl-mid" transform="translate(-1,12) scale(0.75)"/>
@@ -131,20 +131,20 @@
       <use href="#fl-mid" transform="translate(-2,32) scale(0.7)"/>
       <use href="#bud" transform="translate(-2,39) rotate(175)"/>
     </g>
-    <!-- 4-Point Anime Sparkle Star -->
+    <!-- sao lap lanh -->
     <path id="star-4pt" d="M0,-6 Q0.8,-0.8 6,0 Q0.8,0.8 0,6 Q-0.8,0.8 -6,0 Q-0.8,-0.8 0,-6 Z"/>
   </defs>
 
   <g clip-path="url(#win-clip)">
-    <!-- Terminal Background -->
+    <!-- terminal background -->
     <rect width="1080" height="720" fill="#0d1117"/>
     <rect width="1080" height="720" fill="url(#treeGlow)"/>
 
-    <!-- Crescent Moon & Starry Night Sky -->
+    <!-- trang va bau troi sao -->
     <g>
       <path d="M982,82 A26,26 0 1,0 1013,117 A20,20 0 1,1 982,82 Z" fill="#ffebc9" opacity="0.38" filter="url(#moonGlow)"/>
 
-      <!-- Distant Pinpoint Stars -->
+      <!-- khoang cach giua cac ngoi sao -->
       <g opacity="0.45">
         <circle cx="72" cy="58" r="1.0" fill="#cbe4ff"/><circle cx="145" cy="92" r="0.9" fill="#ffe9c7"/>
         <circle cx="218" cy="52" r="1.1" fill="#ffd9eb"/><circle cx="295" cy="112" r="0.8" fill="#ffffff"/>
@@ -162,7 +162,7 @@
         <circle cx="645" cy="605" r="1.0" fill="#ffffff"/><circle cx="725" cy="565" r="0.8" fill="#ffe9c7"/>
       </g>
 
-      <!-- Twinkling 4-Point Anime Sparkle Stars -->
+      <!-- lam cho sao lap lanh -->
       <g transform="translate(625,65) scale(0.85)"><use href="#star-4pt" fill="#ffd9eb"><animate attributeName="opacity" values="0.2;0.75;0.2" dur="3.4s" repeatCount="indefinite"/></use></g>
       <g transform="translate(752,92) scale(0.75)"><use href="#star-4pt" fill="#ffe9c7"><animate attributeName="opacity" values="0.65;0.15;0.65" dur="4.1s" repeatCount="indefinite"/></use></g>
       <g transform="translate(928,62) scale(0.95)"><use href="#star-4pt" fill="#cbe4ff"><animate attributeName="opacity" values="0.25;0.8;0.25" dur="3.8s" repeatCount="indefinite"/></use></g>
